@@ -1,0 +1,10 @@
+﻿# Shippy Bounty Hunter - Dependencies
+# Pure Python stdlib â€” no external packages required.
+#
+# The project uses only standard library modules:
+#   json, os, re, ssl, subprocess, urllib.request, time, argparse,
+#   shutil, difflib, pathlib
+#
+# If you want to extend with LLM integration (Phase 2), add:
+# openai>=1.0.0
+# anthropic>=0.20.0

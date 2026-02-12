@@ -1,0 +1,8 @@
+{
+  "username": "your_username",
+  "email": "your_email@example.com",
+  "evmAddress": "0x0000000000000000000000000000000000000000",
+  "solanaAddress": "YourSolanaAddressHere",
+  "apiToken": "your_api_token_here",
+  "moltbookLinked": false
+}

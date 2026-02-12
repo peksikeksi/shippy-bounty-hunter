@@ -1,0 +1,25 @@
+# Secrets
+.env
+*.json
+!config.example.json
+colosseum_key.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.tox/
+
+# Working directories
+current_bounty_work/
+
+# Logs
+*.log
+
+# Legacy
+gitwork_test_wallet.json
+.agentwallet/
+dist/
+build/
